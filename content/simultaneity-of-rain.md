@@ -19,7 +19,7 @@ Each thought a thousand waves\
 of electric spikes, spreading\
 over the rolling grey mass
 
-The simulteneity of thought\
+The simultaneity of thought\
 disguised as a rolling train
 
 As I stand in the falling rain\
